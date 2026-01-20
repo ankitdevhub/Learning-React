@@ -1,3 +1,5 @@
+import React from "react";
+import ReactDOM from "react-dom/client"
 // const element = React.createElement(
 //   "div",
 //   {},
@@ -18,17 +20,40 @@
 // root.render(element);
 
 
-const element=React.createElement("h1",{id:"first",style:{backgroundColor:"green"}},"Hello Coder Army");
+const element = React.createElement(
+  "h1",
+  { key: "heading", id: "first", style: { backgroundColor: "green" } },
+  "Hello Coder Army"
+);
 
-const element2=React.createElement("h2",{},"this is the unorder list");
+const element2 = React.createElement(
+  "h2",
+  { key: "subheading" },
+  "this is the unorder list"
+);
 
-const div1=React.createElement("div",{},[element,element2]);
+// jsx
 
-// ReactDOM.render(element,document.getElementById("root")); -----------> not valid in react 18,IT WAS SLOW TO FORM RENDER ON THE WEB PAGE
- 
-const root=ReactDOM.createRoot(document.getElementById('root'));
+const age=10;
 
-root.render(div1);
+const element3=(
+    <>
+
+    <h1>"Hello day03 of react,learnt about,parcel,npx,babel,jsx" {age}</h1>
+    <h1>"Hello day03 of react,learnt about,parcel,npx,babel,jsx" {age}</h1>
+    
+    
+    </>
+
+         
+
+)
+
+const div1 = React.createElement("div", {}, [element, element2]);
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(element3);
+
 
 
 

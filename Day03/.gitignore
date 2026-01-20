@@ -1,0 +1,6 @@
+# Node dependencies
+node_modules/
+
+# Parcel cache & build
+.parcel-cache/
+dist/
